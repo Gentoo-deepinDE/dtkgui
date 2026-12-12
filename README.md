@@ -1,10 +1,15 @@
 # dtkgui
 
-Shared build-ready source snapshot for the Deepin Desktop Environment.
+Shared, distribution-neutral source snapshot for the two packaging targets:
 
-Distribution-neutral:
+- Gentoo overlay: https://github.com/Gentoo-deepinDE/dde-overlay
+- Ubuntu 26.04 packaging: https://github.com/Gentoo-deepinDE/ubuntu-dde
 
-- Gentoo packaging: https://github.com/Gentoo-deepinDE/dde-overlay
-- Ubuntu packaging: https://github.com/Gentoo-deepinDE/ubuntu-dde
-- Patches and version decisions are maintained in `dde-overlay` and merged
-  into this snapshot when needed.
+The overlay is the source of truth for versions, patches and build
+decisions.  This tree contains the build-ready source without Debian
+packaging; the `debian/` directory lives in
+`ubuntu-dde/packages/dtkgui`.  Upstream README files are kept as
+`README.upstream*.md`.
+
+Upstream: https://github.com/linuxdeepin/dtkgui
+Snapshot: 6.7.56
